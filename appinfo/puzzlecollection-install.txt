@@ -4,7 +4,7 @@ set name.puzzlecollection=Simon Tatham's Portable Puzzle Collection
 
 rem No ARM64 version
 set exe.puzzlecollection=puzzles-%pkgver.puzzlecollection%-installer.msi
-set SHA256.puzzlecollection=a1b03bf8561c98b086dbcc6af71900ebd05fdd1e29dd69384b822f172d13303b
+set SHA256.puzzlecollection=2affdb4a5eb207998e4a8b4925fb8864d80cd9eed63e36a295156ba4a7983e27
 set url.puzzlecollection=https://www.chiark.greenend.org.uk/~sgtatham/puzzles/puzzles-%pkgver.puzzlecollection%-installer.msi
 
 set arg.puzzlecollection=/qn /norestart
