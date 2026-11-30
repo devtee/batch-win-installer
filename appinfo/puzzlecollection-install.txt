@@ -1,5 +1,5 @@
-set pkgver.puzzlecollection=20260923.616da16
-set ver.puzzlecollection=0.0.14719.0
+set pkgver.puzzlecollection=20261129.8291b01
+set ver.puzzlecollection=0.0.14786.0
 set name.puzzlecollection=Simon Tatham's Portable Puzzle Collection
 
 rem No ARM64 version
