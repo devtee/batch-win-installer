@@ -1,4 +1,4 @@
-set pkgver.firefox=161.0.1
+set pkgver.firefox=162.0
 set ver.firefox=%pkgver.firefox%
 set name.firefox=Mozilla Firefox
 
@@ -8,12 +8,12 @@ rem Search for "win64/en-US/Firefox Setup" and "win64-aarch64/en-US/Firefox Setu
 set exe.firefox=Firefox Setup %pkgver.firefox%.exe
 
 if /i "%CPUarch%"=="AMD64" (
- set SHA256.firefox=49a1848f084113096369bb5ad24747a0adbc1aedc308218fd3b0af29349849c2
+ set SHA256.firefox=d39a510cb4c0053ff75619cd7ef2a26e6eb7cea7f3b0ba1dcc441d2002431990
  set url.firefox=https://download-installer.cdn.mozilla.net/pub/firefox/releases/%pkgver.firefox%/win64/en-US/%exe.firefox%
 )
 
 if /i "%CPUarch%"=="ARM64" (
- set SHA256.firefox=eec49e45799ab5b9849376aa8bf25e877c524b3c889617ce81dccc0377fa5cff
+ set SHA256.firefox=bb980853e6f881ac0d9f9a49b019667803a63ad7a4df801822f2f1d383c14793
  set url.firefox=https://download-installer.cdn.mozilla.net/pub/firefox/releases/%pkgver.firefox%/win64-aarch64/en-US/%exe.firefox%
 )
 
