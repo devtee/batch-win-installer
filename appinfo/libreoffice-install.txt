@@ -1,14 +1,14 @@
-set pkgver.libreoffice=26.8.3
-set ver.libreoffice=26.8.3.1
+set pkgver.libreoffice=26.8.4
+set ver.libreoffice=26.8.4.1
 set name.libreoffice=LibreOffice
 if /i "%CPUarch%"=="AMD64" (
 set exe.libreoffice=LibreOffice_%pkgver.libreoffice%_Win_x86-64.msi
-set SHA256.libreoffice=0e6918c273eabbdbbd800ee0dacbbf130a14c13c2e4cec861b06dd59e015bf94
+set SHA256.libreoffice=ee44cbdb322e78eb730ccc4f6a3363443f71918b8ac7970dd3297a44da4588db
 set url.libreoffice=https://download.documentfoundation.org/libreoffice/stable/%pkgver.libreoffice%/win/x86_64/LibreOffice_%pkgver.libreoffice%_Win_x86-64.msi
 )
 if /i "%CPUarch%"=="ARM64" (
 set exe.libreoffice=LibreOffice_%pkgver.libreoffice%_Win_aarch64.msi
-set SHA256.libreoffice=8ee2ef81ca4103d3eeb06ca9f4ef0b5cbb83357d21d14a449f767bfb29183158
+set SHA256.libreoffice=87def4bd1dd8ad78cd7db9e0e16e0ee0e0035232afbca424668279a959c1e1d0
 set url.libreoffice=https://download.documentfoundation.org/libreoffice/stable/%pkgver.libreoffice%/win/aarch64/LibreOffice_%pkgver.libreoffice%_Win_aarch64.msi
 )
 set arg.libreoffice=/qn /passive /norestart
