@@ -1,16 +1,16 @@
-set pkgver.libreofficehelp=26.8.3
-set ver.libreofficehelp=26.8.3.1
+set pkgver.libreofficehelp=26.8.4
+set ver.libreofficehelp=26.8.4.1
 set name.libreofficehelp=LibreOffice Help Pack
 
 rem  See https://www.libreoffice.org/download/#other_versions to get SHA sums
 if /i "%CPUarch%"=="AMD64" (
 set exe.libreofficehelp=LibreOffice_%pkgver.libreofficehelp%_Win_x86-64_helppack_en-US.msi
-set SHA256.libreofficehelp=fc078a2c442655678866aae33b1931b2885bf3c16936b9eee271e78259ea3466
+set SHA256.libreofficehelp=f7d16f97e74bc53c60c17ba41033e4be4298b17ead779f013ecddb8daa0ac059
 set url.libreofficehelp=https://download.documentfoundation.org/libreoffice/stable/%pkgver.libreofficehelp%/win/x86_64/LibreOffice_%pkgver.libreofficehelp%_Win_x86-64_helppack_en-US.msi
 )
 if /i "%CPUarch%"=="ARM64" (
 set exe.libreofficehelp=LibreOffice_%pkgver.libreofficehelp%_Win_aarch64_helppack_en-US.msi
-set SHA256.libreofficehelp=9734add65d1a461c475fa9b53541a50f06aa576750789c2180c8d29376b1b468
+set SHA256.libreofficehelp=3040ce06280beed84cc6884f5f46f442aea610571acd7fad6c564e0ef034e26c
 set url.libreofficehelp=https://download.documentfoundation.org/libreoffice/stable/%pkgver.libreofficehelp%/win/aarch64/LibreOffice_%pkgver.libreofficehelp%_Win_aarch64_helppack_en-US.msi
 )
 set arg.libreofficehelp=/qn /passive /norestart
