@@ -2,20 +2,20 @@ rem ----------------------------------------------------------------------------
 rem NOTE if updating version, DELETE the ZoomInstallerFull.msi from the files subfolder so that the latest version will be downloaded
 rem  Zoom installers at at https://zoom.us/download/admin
 rem -------------------------------------------------------------------------------------------------------------------------------------
-set pkgver.zoomclient=7.2.5.51704
-set ver.zoomclient=7.2.51704
+set pkgver.zoomclient=7.3.0.55624
+set ver.zoomclient=7.3.55624
 set name.zoomclient=Zoom Workspace Client
 
 if /i "%CPUarch%"=="AMD64" (
 set exe.zoomclient=ZoomInstallerFull.msi
-set SHA256.zoomclient=8e81e0d7dc401880c4cdfd14db8bed51308608b7aa67fa1e2ca31ccaa71cad93
+set SHA256.zoomclient=04b389e4f8bff57d3894878d12d380f41cdb31021e1c57e29403f2d0c5d2093b
 set url.zoomclient=https://cdn.zoom.us/prod/%pkgver.zoomclient%/x64/ZoomInstallerFull.msi
 set regtext.zoomclient=Zoom Workplace (64-bit)
 )
 
 if /i "%CPUarch%"=="ARM64" (
 set exe.zoomclient=ZoomInstallerFull.msi
-set SHA256.zoomclient=7b35359606578d50f2a71e6b061bd1202dd481d2b6d0380be9ad72dcb32329c0
+set SHA256.zoomclient=cf4353c0528be7f3c7c98fa9f85c8f52175afe5b8afa0c33812a730eb84bba32
 set url.zoomclient=https://cdn.zoom.us/prod/%pkgver.zoomclient%/arm64/ZoomInstallerFull.msi
 set regtext.zoomclient=Zoom Workplace (ARM64)
 )
